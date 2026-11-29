@@ -87,7 +87,8 @@ def jonathan_cards(src, season, devin):
 
     Revisions are merged game by game in submission order: a later card only
     carries the games still open, so its picks override but never erase an
-    earlier pick on a locked game."""
+    earlier pick on a locked game. A week in records/jonathan_cards_<season>.json
+    fills in games the API card lacks; it never overrides an API pick."""
     by_slate = {}
     for r in fetch_json(src)["cards"]:
         if r["who"] != "jonathan":
@@ -108,6 +109,10 @@ def jonathan_cards(src, season, devin):
             if week not in cards:
                 cards[week] = d["picks"]
                 lines[week] = d.get("lines", SHEET_LINES)
+            else:
+                # hand-filed picks on games the API card never had (locked before he saved it)
+                have = {g for g, _, _ in cards[week]}
+                cards[week] += [p for p in d["picks"] if p[0] not in have]
     return cards, lines
 
 
