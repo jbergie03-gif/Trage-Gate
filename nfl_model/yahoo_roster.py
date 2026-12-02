@@ -209,17 +209,28 @@ def format_markdown(data):
     return "\n".join(lines)
 
 
+def resolve_url(url=None, league=None, team=None, env_url=None):
+    """Resolve target team URL: explicit --url > --league/--team > YAHOO_TEAM_URL > default."""
+    if url:
+        return url
+    if league is not None or team is not None:
+        return team_url(league or DEFAULT_LEAGUE_ID, team or DEFAULT_TEAM_ID)
+    if env_url:
+        return env_url
+    return DEFAULT_URL
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--url", default=os.environ.get("YAHOO_TEAM_URL"))
-    ap.add_argument("--league", default=DEFAULT_LEAGUE_ID)
-    ap.add_argument("--team", default=DEFAULT_TEAM_ID)
+    ap.add_argument("--url")
+    ap.add_argument("--league")
+    ap.add_argument("--team")
     ap.add_argument("--timeout", type=int, default=15)
     ap.add_argument("--json", action="store_true", dest="as_json")
     ap.add_argument("--out", help="Write output to this path instead of stdout")
     a = ap.parse_args()
 
-    url = a.url or team_url(a.league, a.team)
+    url = resolve_url(a.url, a.league, a.team, os.environ.get("YAHOO_TEAM_URL"))
     data = fetch_roster(url=url, timeout=a.timeout)
     text = (
         json.dumps(data, indent=2) + "\n"

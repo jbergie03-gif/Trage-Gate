@@ -171,6 +171,23 @@ class TestYahooRoster(unittest.TestCase):
                 self.assertTrue(any("Live Yahoo pull failed" in l for l in lines))
                 self.assertTrue(any("Falling back to" in l for l in lines))
 
+    def test_resolve_url_precedence(self):
+        env = "https://football.fantasysports.yahoo.com/f1/999/9"
+        self.assertEqual(yahoo_roster.resolve_url(env_url=env), env)
+        self.assertEqual(
+            yahoo_roster.resolve_url(team="1", env_url=env),
+            "https://football.fantasysports.yahoo.com/f1/1457907/1",
+        )
+        self.assertEqual(
+            yahoo_roster.resolve_url(league="222", env_url=env),
+            "https://football.fantasysports.yahoo.com/f1/222/4",
+        )
+        self.assertEqual(
+            yahoo_roster.resolve_url(url="https://example.com/t", team="1", env_url=env),
+            "https://example.com/t",
+        )
+        self.assertEqual(yahoo_roster.resolve_url(), yahoo_roster.DEFAULT_URL)
+
 
 if __name__ == "__main__":
     unittest.main()
