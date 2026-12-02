@@ -479,13 +479,17 @@ column from the front page, saved as one text file each under
 ### `weekly_brief.py` — the Saturday bundle
 
 Runs the pulls in order (`fetch_data.sh`, `odds_snapshot.py`,
-`fantasyguru_pull.py`) and writes `~/fgdata/brief/<season>-w<week>.md`: the
+`fantasyguru_pull.py`, plus `yahoo_roster.py` against Jonathan's public Yahoo
+team page) and writes `~/fgdata/brief/<season>-w<week>.md`: the
 model's slate against the DraftKings snapshot with the same notes as the pick
-sheet, the input check, Fantasy Guru's rank for every player on the Yahoo
-roster (read from `~/memory/yahoo-fantasy-team.md`, else the first
-`~/memory/*/yahoo-fantasy-team.md`; `--roster` to point elsewhere), the largest SMASH line mismatches, and an index of the week's
-articles. A Saturday-morning Devin automation runs it and writes the summary
-from that file. `--no-pull` re-reads what is already on disk.
+sheet, the input check, Jonathan's live Yahoo Fantasy roster (pulled directly
+from `https://football.fantasysports.yahoo.com/f1/1457907/4` with no login or
+API keys because league 1457907 is publicly viewable; cached at
+`~/fgdata/yahoo/roster.json` and falling back to `--roster` /
+`yahoo-fantasy-team.md` if the live pull fails), Fantasy Guru's rank for every
+player on that roster, the largest SMASH line mismatches, and an index of the
+week's articles. A Saturday-morning Devin automation runs it and writes the
+summary from that file. `--no-pull` re-reads what is already on disk.
 
 Downloads go to `~/fgdata/<set>/<date>/` — outside the repo, because it is a
 paid feed and not ours to republish. The login session is cached in a persistent
