@@ -140,12 +140,20 @@ class TestYahooRoster(unittest.TestCase):
                 self.assertTrue(os.path.exists(cache_path))
                 self.assertIn("Sunday Kickoff Jon", lines[0])
 
-                # --no-pull reads from cache
+                # --no-pull reads from cache for the same URL
                 lines2, names2 = weekly_brief.roster_section(
                     yahoo_roster.DEFAULT_URL, None, pull=False
                 )
                 self.assertEqual(names2, names)
                 self.assertEqual(lines2, lines)
+
+                # --no-pull does not reuse cache for a different team URL
+                other_url = yahoo_roster.team_url("1457907", "1")
+                lines3, names3 = weekly_brief.roster_section(
+                    other_url, None, pull=False
+                )
+                self.assertEqual(names3, [])
+                self.assertTrue(any("not " + other_url in l for l in lines3))
 
     def test_weekly_brief_roster_section_fallback(self):
         with tempfile.TemporaryDirectory() as tmp:

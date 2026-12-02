@@ -221,7 +221,11 @@ def roster_section(yahoo_url, roster_path, pull=True):
         elif os.path.exists(YAHOO_CACHE):
             try:
                 with open(YAHOO_CACHE) as fh:
-                    data = json.load(fh)
+                    cached = json.load(fh)
+                if cached.get("url") == yahoo_url:
+                    data = cached
+                else:
+                    err = f"cached roster is for {cached.get('url')}, not {yahoo_url}"
             except Exception as e:  # noqa: BLE001
                 err = f"cached roster unreadable: {e}"
     if data and data.get("players"):
