@@ -107,9 +107,14 @@ def check_section(season, week):
         return ["## Input check", f"failed: {e}"]
 
 
-def gameday_section(season, week, roster):
+def gameday_section(season, week, names, roster_path):
     try:
-        return gameday_check.check(season, week, roster)
+        listed = dict(gameday_check.roster(roster_path))
+    except (OSError, UnicodeDecodeError):
+        listed = {}
+    mine = [(n, listed.get(n, "")) for n in names] or roster_path
+    try:
+        return gameday_check.check(season, week, mine)
     except Exception as e:  # noqa: BLE001 - ESPN down should not sink the brief
         return ["## Game-day check", f"failed: {e!r}"]
 
@@ -281,9 +286,7 @@ def main():
     L += weather_section(season, week, log=not a.no_pull) + [""]
     L += check_section(season, week) + [""]
     roster_lines, roster = roster_section(a.yahoo_url, a.roster, pull=not a.no_pull)
-    listed = dict(gameday_check.roster(a.roster))
-    L += gameday_section(season, week, [(n, listed.get(n, "")) for n in roster] or a.roster)
-    L += [""]
+    L += gameday_section(season, week, roster, a.roster) + [""]
     L += roster_lines + [""]
     L += rankings_section(roster) + [""]
     L += smash_section() + [""]
