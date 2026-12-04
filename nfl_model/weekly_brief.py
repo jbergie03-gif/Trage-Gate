@@ -281,7 +281,9 @@ def main():
     L += weather_section(season, week, log=not a.no_pull) + [""]
     L += check_section(season, week) + [""]
     roster_lines, roster = roster_section(a.yahoo_url, a.roster, pull=not a.no_pull)
-    L += gameday_section(season, week, roster or a.roster) + [""]
+    listed = dict(gameday_check.roster(a.roster))
+    L += gameday_section(season, week, [(n, listed.get(n, "")) for n in roster] or a.roster)
+    L += [""]
     L += roster_lines + [""]
     L += rankings_section(roster) + [""]
     L += smash_section() + [""]

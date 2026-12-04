@@ -211,9 +211,10 @@ def model_qbs(season, week, data=DATA):
 
 
 def roster(path):
-    """[(player, team in the file)] from the Yahoo roster table, or a list of names."""
+    """[(player, team in the file)] from the Yahoo roster table, or a list of
+    names / (name, team) pairs."""
     if isinstance(path, (list, tuple)):
-        return [(n, "") for n in path]
+        return [(n, "") if isinstance(n, str) else tuple(n) for n in path]
     rows = []
     if not path or not os.path.exists(path):
         return rows
