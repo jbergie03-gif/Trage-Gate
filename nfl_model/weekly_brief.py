@@ -22,6 +22,7 @@ section is their text, quoted, so it stays marked as a media claim.
 import argparse
 import datetime
 import glob
+import json
 import os
 import re
 import subprocess
@@ -34,9 +35,11 @@ import gameday_check
 import input_check
 import picksheet_build
 import weather
+import yahoo_roster
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PACIFIC = fg.PACIFIC
+YAHOO_CACHE = os.path.join(fg.OUT, "yahoo", "roster.json")
 
 
 def run(cmd, env=None):
@@ -209,11 +212,58 @@ def roster_names(path):
     return names
 
 
+def roster_section(yahoo_url, roster_path, pull=True):
+    """Pull Jonathan's live Yahoo roster; fall back to cached JSON or memory note."""
+    err = None
+    data = None
+    if yahoo_url:
+        if pull:
+            try:
+                data = yahoo_roster.fetch_roster(yahoo_url)
+                try:
+                    os.makedirs(os.path.dirname(YAHOO_CACHE), exist_ok=True)
+                    with open(YAHOO_CACHE, "w") as fh:
+                        json.dump(data, fh, indent=2)
+                except OSError:
+                    pass
+            except Exception as e:  # noqa: BLE001 - brief still runs with fallback
+                err = str(e)
+        elif os.path.exists(YAHOO_CACHE):
+            try:
+                with open(YAHOO_CACHE) as fh:
+                    cached = json.load(fh)
+                if cached.get("url") == yahoo_url:
+                    data = cached
+                else:
+                    err = f"cached roster is for {cached.get('url')}, not {yahoo_url}"
+            except Exception as e:  # noqa: BLE001
+                err = f"cached roster unreadable: {e}"
+    if data and data.get("players"):
+        lines = yahoo_roster.format_markdown(data).splitlines()
+        names = [p["name"] for p in data["players"]]
+        return lines, names
+    names = roster_names(roster_path)
+    lines = ["## Yahoo Fantasy roster"]
+    if err:
+        lines.append(f"- Live Yahoo pull failed ({err}).")
+    if names:
+        lines.append(
+            f"- Falling back to {roster_path} ({len(names)} players; verify moves with Jonathan)."
+        )
+    else:
+        lines.append(
+            "- No live Yahoo roster and no fallback roster file found; ask Jonathan to confirm his roster."
+        )
+    return lines, names
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--season", type=int)
     ap.add_argument("--week", type=int)
     ap.add_argument("--no-pull", action="store_true")
+    ap.add_argument("--yahoo-url",
+                    default=os.environ.get("YAHOO_TEAM_URL", yahoo_roster.DEFAULT_URL))
     ap.add_argument("--roster", default=default_roster())
     ap.add_argument("--out")
     a = ap.parse_args()
@@ -230,8 +280,10 @@ def main():
     L += model_section(df, season, week) + [""]
     L += weather_section(season, week, log=not a.no_pull) + [""]
     L += check_section(season, week) + [""]
-    L += gameday_section(season, week, a.roster) + [""]
-    L += rankings_section(roster_names(a.roster)) + [""]
+    roster_lines, roster = roster_section(a.yahoo_url, a.roster, pull=not a.no_pull)
+    L += gameday_section(season, week, roster or a.roster) + [""]
+    L += roster_lines + [""]
+    L += rankings_section(roster) + [""]
     L += smash_section() + [""]
     L += articles_section()
 

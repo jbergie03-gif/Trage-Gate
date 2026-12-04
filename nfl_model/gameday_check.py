@@ -211,7 +211,9 @@ def model_qbs(season, week, data=DATA):
 
 
 def roster(path):
-    """[(player, team in the file)] from the Yahoo roster table."""
+    """[(player, team in the file)] from the Yahoo roster table, or a list of names."""
+    if isinstance(path, (list, tuple)):
+        return [(n, "") for n in path]
     rows = []
     if not path or not os.path.exists(path):
         return rows
@@ -240,8 +242,8 @@ def check(season=None, week=None, roster_path=None, data=DATA, with_model=True):
     up = [g for g in games if g["state"] == "pre"]
 
     with cf.ThreadPoolExecutor(8) as ex:
-        all_ids = {team(t["team"]["abbreviation"]): t["team"]["id"]
-                   for t in get(TEAMS)["sports"][0]["leagues"][0]["teams"]}
+        nfl = [t["team"] for t in get(TEAMS)["sports"][0]["leagues"][0]["teams"]]
+        all_ids = {team(t["abbreviation"]): t["id"] for t in nfl}
         charts = dict(zip(all_ids, ex.map(depth_chart, all_ids.values())))
         reports = dict(zip([g["event"] for g in up],
                            ex.map(game_injuries, [g["event"] for g in up])))
@@ -337,7 +339,9 @@ def check(season=None, week=None, roster_path=None, data=DATA, with_model=True):
     L.append("")
 
     # ---- Jonathan's roster --------------------------------------------------
-    mine = roster(roster_path)
+    # Yahoo lists a team defense by nickname ("Buccaneers"); it has no depth chart.
+    defenses = {norm(t.get(k, "")) for t in nfl for k in ("name", "displayName", "location")}
+    mine = [(n, t) for n, t in roster(roster_path) if norm(n) not in defenses]
     if mine:
         kick = {g[s]: g for g in games for s in ("away", "home")}
         L += ["### Jonathan's roster on the depth charts", "",
