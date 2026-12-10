@@ -32,5 +32,11 @@
     ["PIT@CIN", "CIN -3.5", false], ["LAC@BAL", "BAL -5.5", false]]},
   "12": {"lines": "the sheet's DraftKings spread", "source": "Wednesday-Friday games only, sent by Jonathan in Devin chat 2026-11-28 10:12 PM PT, after all five were final; CHI double named the same night, after the final. Lines are the live Week 12 sheet's. His Sunday-Monday picks come from his site card (2026-11-28 10:10 PM PT); CHI replaces the SF double there, which he is to unstar before SEA@SF kicks off", "picks": [
     ["GB@LA", "GB +2.5", false], ["CHI@DET", "CHI -1.5", true], ["PHI@DAL", "PHI +8.5", false],
-    ["KC@BUF", "KC +3.0", false], ["DEN@PIT", "DEN -3.5", false]]}
+    ["KC@BUF", "KC +3.0", false], ["DEN@PIT", "DEN -3.5", false]]},
+  "13": {"lines": "ESPN Pick'em's lines", "source": "ESPN Pigskin Pick'em group picks (entry The Champ is Here, 90 pts = 9 correct), sent by Jonathan in Devin chat 2026-12-09 9:37 PM PT, after all games were final; doubles DEN and TB named by him the same night, after the finals", "picks": [
+    ["KC@LA", "KC -2.5", false], ["DET@ATL", "DET -5.5", false], ["CIN@CLE", "CLE +6.5", false],
+    ["JAX@CHI", "CHI -3.5", false], ["WAS@TEN", "TEN +5.5", false], ["SF@NYG", "NYG +5.5", false],
+    ["GB@NO", "GB -6.5", false], ["LAC@TB", "TB -6.5", true], ["MIA@DEN", "DEN -14.5", true],
+    ["PHI@ARI", "PHI -4.5", false], ["BUF@NE", "BUF -9.5", false], ["CAR@MIN", "MIN -6.5", false],
+    ["HOU@PIT", "HOU -2.5", false], ["DAL@SEA", "DAL +6.5", false]]}
 }
