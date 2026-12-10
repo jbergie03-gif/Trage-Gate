@@ -683,6 +683,18 @@ Finals come from the ESPN scoreboard; each pick is graded on the line it was
 filed at, so the two cards can carry different numbers on the same game.
 One point per cover, two for a double, pushes void. Served at `/standings`.
 
+When Jonathan picked on ESPN Pick'em instead of the site, `espn_pickem.py`
+files that week from his public entry ("The Champ is Here", no login). It
+grades every pick against the ESPN final and stops if any disagrees with
+ESPN's own result. ESPN has no doubles, so it only files once he names them:
+
+```
+python3 espn_pickem.py --week 13                    # show his ESPN card + check
+python3 espn_pickem.py --week 13 --doubles CHI,DEN  # file it (or --doubles none)
+```
+
+It refuses a week he already has a site card for, or one already filed.
+
 ## 12. Offensive line: rating one lineman fails, counting absent starters works
 
 The model docks a team the same amount for any missing non-quarterback, so a
