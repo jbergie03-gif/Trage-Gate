@@ -18,6 +18,13 @@
     ["CLE@TEN", "CLE -2.5", false], ["MIA@NYJ", "MIA +4.5", false], ["NYG@HOU", "HOU -10.0", false],
     ["DEN@ARI", "ARI +4.5", false], ["GB@DET", "DET -3.0", false], ["LA@LV", "LV +3.0", false],
     ["KC@SEA", "KC +3.0", false], ["DAL@PHI", "DAL -4.5", false]]},
+  "8": {"lines": "ESPN Pick'em's lines", "source": "ESPN Pigskin Pick'em entry The Champ is Here (8-6, 80 pts), read from ESPN's public entry API 2026-12-09; all picks saved 2026-10-28 ~10:00 AM PT, before every kickoff; no doubles named", "picks": [
+    ["CAR@GB", "GB -3.5", false], ["BAL@BUF", "BUF -3.5", false], ["TEN@CIN", "CIN -10.5", false],
+    ["ARI@DAL", "DAL -6.5", false], ["MIN@DET", "DET -2.5", false], ["IND@JAX", "JAX -7.5", false],
+    ["LV@NYJ", "LV -1.5", false], ["CLE@PIT", "CLE +3.5", false], ["ATL@TB", "ATL +2.5", false],
+    ["LAC@LA", "LA -6.5", false], ["KC@DEN", "DEN +1.5", false], ["NE@MIA", "NE -6.5", false],
+    ["PHI@WAS", "WAS -3.5", false], ["CHI@SEA", "SEA -3.5", false]
+  ]},
   "9": {"lines": "his pick'em app's lines", "source": "Pick'em app sides, lines and doubles pasted by Jonathan 2026-11-19, read from each game's result mark (checked against ESPN finals); lines are the app's, not DraftKings. Week 9's sheet was posted late, after the games, on 2026-11-19.", "picks": [
     ["JAX@BAL", "JAX -9.5", false], ["CIN@ATL", "ATL +2.5", false], ["DEN@CAR", "DEN -2.5", false],
     ["DAL@IND", "DAL -5.5", false], ["NYJ@KC", "KC -9.5", false], ["DET@MIA", "DET -6.5", false],
