@@ -683,17 +683,24 @@ Finals come from the ESPN scoreboard; each pick is graded on the line it was
 filed at, so the two cards can carry different numbers on the same game.
 One point per cover, two for a double, pushes void. Served at `/standings`.
 
-When Jonathan picked on ESPN Pick'em instead of the site, `espn_pickem.py`
-files that week from his public entry ("The Champ is Here", no login). It
-grades every pick against the ESPN final and stops if any disagrees with
-ESPN's own result. ESPN has no doubles, so it only files once he names them:
+Any game Jonathan has no gridironmath.com pick for at kickoff takes his ESPN
+Pick'em pick instead. `espn_pickem.py` reads his public entry ("The Champ is
+Here", no login). ESPN locks each pick at kickoff, just as the site does. The
+script grades every pick against the ESPN final and stops if any result
+disagrees with ESPN's own, or if a pick was saved after kickoff.
+
+- **No site card for the week:** it files his whole ESPN card. ESPN has no
+  doubles, so it files only once he names them.
+- **Site card for the week:** it files only the games that card lacks, as
+  singles unless he names a double.
 
 ```
 python3 espn_pickem.py --week 13                    # show his ESPN card + check
-python3 espn_pickem.py --week 13 --doubles CHI,DEN  # file it (or --doubles none)
+python3 espn_pickem.py --week 13 --doubles CHI,DEN  # file a whole week (or --doubles none)
+python3 espn_pickem.py --week 14 --file             # file the gaps in a site-card week
 ```
 
-It refuses a week he already has a site card for, or one already filed.
+It never changes a week that is already filed.
 
 ## 12. Offensive line: rating one lineman fails, counting absent starters works
 
