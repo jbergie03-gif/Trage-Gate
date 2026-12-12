@@ -57,6 +57,13 @@ def espn_card(season, week, entry=ENTRY):
     return out
 
 
+def games_left(season, week):
+    """Games of the week ESPN has not finished; nothing is filed until there are none."""
+    props = fetch_json(f"{API.format(season=season)}?scoringPeriodId={week}")["propositions"]
+    return ["@".join(team(o["abbrev"]) for o in sorted(p["possibleOutcomes"], key=lambda o: o["subType"]))
+            for p in props if p.get("scoringPeriodId") == week and p["status"] not in ("COMPLETE", "PUSH")]
+
+
 def check(card, scores):
     """Lines that disagree with ESPN's own CORRECT/INCORRECT, or are not final."""
     want = {"W": "CORRECT", "L": "INCORRECT"}
@@ -117,6 +124,9 @@ def main():
         if not card:
             print("Nothing to file.")
             return
+    if left := games_left(a.season, a.week):
+        sys.exit(f"Not filed: {len(left)} game(s) still to play ({', '.join(left)}); "
+                 "he can still pick those on either site, so rerun once the week is over.")
     if bad := check(card, finals(a.season, a.week)):
         sys.exit("Not filed:\n  " + "\n  ".join(bad))
     if a.doubles is None and not site:
