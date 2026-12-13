@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 14 scouting notes — 2026</title>
+<style>
+  :root {
+    --bg:#0f1115; --card:#181b22; --line:#262b36; --text:#e8eaed;
+    --dim:#9aa0ac; --fact:#3fb950; --unknown:#d9a20b; --model:#a371f7;
+    --weather:#58a6ff;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 12px 60px; background:var(--bg);
+    color:var(--text);
+    font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header, main, footer { max-width:680px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 6px; }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:20px; }
+  .game { background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 16px; margin-bottom:12px; }
+  .head { display:flex; justify-content:space-between; align-items:baseline;
+    gap:10px; margin-bottom:10px; }
+  .match { font-size:17px; font-weight:700; }
+  .kick { color:var(--dim); font-size:12px; white-space:nowrap; }
+  .nums { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13px;
+    color:var(--dim); margin-bottom:10px; }
+  .nums b { color:var(--text); font-weight:600; }
+  .pick { color:var(--model); font-weight:700; }
+  .note { display:flex; gap:8px; margin:7px 0; font-size:14.5px; }
+  .tag { flex:none; font-size:10px; font-weight:700; letter-spacing:.05em;
+    padding:3px 6px; border-radius:5px; height:fit-content; margin-top:2px; }
+  .tag.fact { background:#123a1c; color:var(--fact); }
+  .tag.unknown { background:#3a2d08; color:var(--unknown); }
+  .tag.read { background:#241a38; color:var(--model); }
+  .tag.weather { background:#0d2a45; color:var(--weather); }
+  footer { color:var(--dim); font-size:12.5px; border-top:1px solid var(--line);
+    margin-top:24px; padding-top:14px; }
+  a { color:#58a6ff; }
+  nav { max-width:680px; margin:0 auto 16px; font-size:13px; }
+  nav a { margin-right:14px; }
+</style>
+<style id="chrome">
+:root{--bg:#0f1115;--card:#181b22;--line:#262b36;--text:#e8eaed;--dim:#9aa0ac;
+--turf:#2fa84f;--turf-dark:#1b5e2d;--chalk:#f4f1ea;--model:#a371f7;--market:#58a6ff}
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--text);overflow-x:clip}
+nav.site{display:block;max-width:none;width:auto;font-size:16px;position:sticky;top:0;z-index:50;margin:-20px calc(50% - 50vw) 18px;padding:0 16px;
+background:linear-gradient(180deg,#131a16 0%,#0f1115 100%);
+border-bottom:2px solid var(--turf-dark);box-shadow:0 1px 0 #1b5e2d33,0 6px 18px #0008}
+.site .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:4px;
+height:52px;overflow-x:auto;scrollbar-width:none}
+.site .in::-webkit-scrollbar{display:none}
+.site .brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.02em;
+font-size:17px;color:var(--chalk);text-decoration:none;margin-right:10px;white-space:nowrap}
+.site .brand .ball{display:inline-block;width:22px;height:14px;border-radius:50%/60%;
+background:#8b4a1f;border:1.5px solid #c57b3f;position:relative;transform:rotate(-20deg)}
+.site .brand .ball:after{content:"";position:absolute;left:7px;right:7px;top:5px;height:2px;
+background:var(--chalk);box-shadow:0 0 0 .5px var(--chalk)}
+.site a.tab{color:var(--dim);text-decoration:none;font-size:14px;font-weight:600;
+padding:8px 12px;border-radius:9px;white-space:nowrap;position:relative}
+.site a.tab:hover{color:var(--text);background:#ffffff0d}
+.site a.tab.on{color:var(--chalk)}
+.site a.tab.on:after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;
+border-radius:2px;background:var(--turf)}
+.site .in::after{content:"";margin-left:auto;width:48px;height:14px;flex:none;
+background:repeating-linear-gradient(90deg,var(--turf-dark) 0 2px,transparent 2px 10px);opacity:.7}
+@media(max-width:520px){.site .brand span{display:none}}
+</style>
+</head>
+<body>
+<nav class="site"><div class="in"><a class="brand" href="/"><i class="ball"></i><span>Gridiron Math</span></a><a class="tab" href="/">Pick sheet</a><a class="tab" href="/week">Numbers</a><a class="tab on" href="/notes">Notes</a><a class="tab" href="/standings">Standings</a></div></nav>
+<header><h1>Week 14 scouting notes — 2026</h1><div class="sub">Written 2026-12-12 morning PT, after Friday&#x27;s final injury reports. Lines are the DraftKings snapshot of 2026-12-12 09:05 PT. The live Week 14 pick sheet was filed Thursday on that day&#x27;s lines and doubled NE +4.5 (Thursday) and MIA +15.5; Saturday&#x27;s lines moved NYG @ SEA from SEA -7.5 to SEA -9.5, flipping the Saturday model side to NYG +9.5. The live sheet is unchanged. FACT is published and checkable, UNKNOWN is nobody-knows-yet, READ is opinion. None of this moved a pick — the model never sees it.</div></header>
+<main>
+<section class="game">
+  <div class="head"><div class="match">MIN @ NE</div>
+    <div class="kick">Thu 5:15 PM PT</div></div>
+  <div class="nums">model <b>no model pick</b> line <b>MIN -4.5</b> <span class="pick">none — kicked off before the line snapshot (Thursday sheet had NE +4.5, DOUBLE)</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Final: Minnesota 10, New England 9.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Kirk Cousins went 24-of-38 for 266 yards with two interceptions; Tommy DeVito went 16-of-33 for 163 yards with two interceptions (ESPN).</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>already kicked off at kickoff (forecast). Already kicked off.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">TB @ BAL</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>BAL by 2.7</b> line <b>BAL -2.5</b> <span class="pick">BAL -2.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Baltimore ruled out LB Trey Hendrickson (elbow) and listed WR Rashod Bateman (illness) doubtful; Lamar Jackson remains on injured reserve (thumb) and Jacoby Brissett starts.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Tampa Bay ruled out S Antoine Winfield Jr. (ankle) and OT Justin Skule (calf); WR Chris Godwin Jr. (shoulder) and G Cody Mauch (knee) are questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Chris Godwin Jr. plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Two tenths of a point from the line is pure coin flip. Both teams are missing a core defender, and neither side gives a reason to override no opinion.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>54°F, wind 9 mph (gusts 22), rain/snow chance 3% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">NO @ CAR</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>CAR by 4.9</b> line <b>CAR -5.5</b> <span class="pick">NO +5.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>New Orleans ruled out QB Tyler Shough (shoulder), CB Martin Emerson Jr. (shin) and WR Barion Brown (knee); Spencer Rattler starts after going 12-of-24 for 114 yards, two touchdowns and an interception in Week 13.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Carolina ruled out OT Ikem Ekwonu (knee) and LB Patrick Jones II (ankle); Bryce Young is active with no injury designation.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Six tenths of a point off the line is a coin flip. Carolina loses its left tackle, while New Orleans is on its backup quarterback.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>55°F, wind 3 mph (gusts 9), rain/snow chance 26% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">ATL @ CLE</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>CLE by 4.1</b> line <b>CLE -3</b> <span class="pick">CLE -3.0 — edge 1.1, inside the model&#x27;s error bar</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Cleveland ruled out leading rusher RB Quinshon Judkins (concussion); Shedeur Sanders starts at quarterback.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Atlanta confirmed Andy Dalton starts with Michael Penix Jr. on injured reserve (shoulder); CB Billy Bowman Jr. (hamstring), DE LaCale London (hip) and WR Beaux Collins (concussion) are out, and TE Kyle Pitts Sr. (foot) is questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Kyle Pitts Sr. plays, and how Cleveland splits carries behind Dylan Sampson without Judkins.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The model edge is 1.1 against DraftKings and disappears against Pinnacle&#x27;s -3.5, so treat this as a coin flip. Losing Judkins cuts against Cleveland&#x27;s side.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>45°F, wind 7 mph (gusts 22), rain/snow chance 43% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">TEN @ DET</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>DET by 12.5</b> line <b>DET -10</b> <span class="pick">DET -10.0 — edge 2.5</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Detroit ruled out OT Penei Sewell (knee - MCL), DT Tyler Lacy (shoulder) and LB Joe Bachie (knee); RB Jahmyr Gibbs (ankle) and C Seth McLaughlin (back) are questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Tennessee ruled out OT Dan Moore Jr. (biceps) and DE Truman Jones (hamstring); RB Tony Pollard had 37 carries for 105 yards in Week 13 (nflverse).</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Jahmyr Gibbs plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The model clears its error bar here, but losing an All-Pro right tackle and listing Gibbs questionable argue directly against laying double digits. The model docks Detroit only a generic snap-weighted injury cost for Sewell.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">CHI @ MIA</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>CHI by 12.5</b> line <b>CHI -15.5</b> <span class="pick">MIA +15.5 — DOUBLE</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Chicago ruled out TE Colston Loveland (knee) and listed RB D&#x27;Andre Swift (knee) questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Miami listed OT Austin Jackson (elbow) and RB Ollie Gordon II (ankle) doubtful; Kyle McCord shared Wednesday first-team reps with Malik Willis (IR, groin, listed questionable). Re-run with Willis at quarterback moves the model from CHI by 12.5 to CHI by 10.6.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Malik Willis is activated from IR to start over Kyle McCord, and whether D&#x27;Andre Swift plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>A bet on a huge number, not on Miami. The model still projects Chicago by nearly two touchdowns, and Miami has two offensive starters listed doubtful.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>83°F, wind 15 mph (gusts 24), rain/snow chance 20% at kickoff (forecast). Small under lean: wind 15 mph.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">DEN @ NYJ</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>DEN by 0.8</b> line <b>DEN -3</b> <span class="pick">NYJ +3.0 — edge 2.2, inside the model&#x27;s error bar</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>New York ruled out OL Blake Freeland (back) and listed LB Jamien Sherwood (toe) and S Malachi Moore (knee) questionable; Geno Smith remains the starter.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Denver has no players ruled out; S Taylor Rapp (personal) is questionable, and Bo Nix went 23-of-27 for 258 yards and three touchdowns in Week 13.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Getting the full field goal at home drives the 2.2-point edge, though it sits inside the error bar and Pinnacle is already down to 2.5.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>53°F, wind 9 mph (gusts 19), rain/snow chance 3% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">IND @ PHI</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>IND by 1.4</b> line <b>PHI -3</b> <span class="pick">IND +3.0 — DOUBLE, biggest gap on the board</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Philadelphia ruled out TE Dallas Goedert (shoulder), CBs Riq Woolen (quad), Kelee Ringo (hamstring) and Jonathan Jones (ankle), and LB Jeremiah Trotter Jr. (concussion); CB Kenny Moore II (foot) is questionable, and Joe Milton III starts with Jalen Hurts on injured reserve.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Indianapolis ruled out DE Arden Key (ankle) and TE Will Mallory (hamstring); Anthony Richardson Sr. starts at quarterback.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How much of Philadelphia&#x27;s decimated secondary holds up against Indianapolis, and how the model prices Joe Milton III on 173 career dropbacks.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>One of the rare spots where the injury report and the model point the same way: Philadelphia is down three corners, a linebacker and its starting tight end, and the model already likes Indianapolis outright.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>52°F, wind 7 mph (gusts 20), rain/snow chance 2% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">HOU @ WAS</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>HOU by 1.2</b> line <b>HOU -3</b> <span class="pick">WAS +3.0 — edge 1.8, inside the model&#x27;s error bar</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Jayden Daniels (ankle/hand/elbow) practiced fully Thursday and carries no injury designation after Marcus Mariota started Week 13; re-run with Mariota moves the model only slightly from HOU by 1.2 to HOU by 0.9.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Washington ruled out WRs Antonio Williams (knee) and Luke McCaffrey (neck) and DE Charles Omenihu (calf); Brandon Aiyuk will not be activated from the practice squad (ESPN).</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Houston ruled out OTs Aireontae Ersery (groin) and Trent Brown (finger), LB Jake Hansen (back) and WR Kayshon Boutte (hip); WR Tank Dell (shoulder) is questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Tank Dell plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Both teams are missing pieces — Houston two tackles, Washington two receivers. The edge is inside the error bar, so this is a lean at best.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>54°F, wind 10 mph (gusts 23), rain/snow chance 3% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">KC @ CIN</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>KC by 4.3</b> line <b>KC -2.5</b> <span class="pick">KC -2.5 — edge 1.8, inside the model&#x27;s error bar</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Joe Burrow (ankle/ribs) was confirmed good to go Friday by Zac Taylor; Cincinnati has no players carrying an Out, Doubtful or Questionable tag.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Kansas City ruled out DT Omarr Norman-Lott (knee); Patrick Mahomes is active with no injury designation.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Healthy quarterbacks on both sides and a 1.8-point model edge inside the error bar. A 74% rain forecast at kickoff is the main variable for scoring.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>47°F, wind 4 mph (gusts 14), rain/snow chance 74% at kickoff (forecast). Lean under: rain 74%.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">LAC @ LV</div>
+    <div class="kick">Sun 1:05 PM PT</div></div>
+  <div class="nums">model <b>LV by 1.6</b> line <b>LV -3</b> <span class="pick">LAC +3.0 — edge 1.4, inside the model&#x27;s error bar</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Las Vegas ruled out DT JJ Pegues (elbow) and CB Darrell Luter Jr. (hamstring); TE Brock Bowers (ankle) is questionable, and Fernando Mendoza starts (98 career dropbacks).</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>The Chargers ruled out LB Daiyan Henley (knee) and RB Kimani Vidal (knee - MCL); WRs Tre&#x27; Harris (back) and Theo Wease Jr. (groin) and OT Travis Burke (shoulder) are questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Brock Bowers plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Small edge inside the error bar, and the model is discounting Mendoza on fewer than 100 career dropbacks. Bowers&#x27; status matters more than 1.4 points of model gap.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">NYG @ SEA</div>
+    <div class="kick">Sun 1:25 PM PT</div></div>
+  <div class="nums">model <b>SEA by 7.5</b> line <b>SEA -9.5</b> <span class="pick">NYG +9.5 — edge 1.9, inside the model&#x27;s error bar (Thursday sheet had SEA -7.5)</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Seattle ruled out OT Abraham Lucas (ankle) and CB Nehemiah Pritchett (hamstring), listed DT Jarran Reed (toe) doubtful, and listed G Quenton Nelson (knee) questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>New York has no players carrying an Out, Doubtful or Questionable designation; J.J. McCarthy starts with Jaxson Dart on injured reserve.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Quenton Nelson plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The line moved two points toward Seattle since Thursday, which flipped the model from SEA -7.5 on the live sheet to NYG +9.5 on Saturday&#x27;s number. Neither side clears the error bar.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>45°F, wind 5 mph (gusts 10), rain/snow chance 85% at kickoff (forecast). Lean under: rain 85%.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">LA @ SF</div>
+    <div class="kick">Sun 1:25 PM PT</div></div>
+  <div class="nums">model <b>SF by 5.7</b> line <b>SF -5.5</b> <span class="pick">SF -5.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>San Francisco lists WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder), G Dominick Puni (knee) and CB Upton Stout (Shoulder) as questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>The Rams ruled out LB Omar Speights (knee - MCL), listed CB Josh Wallace (hamstring) doubtful, and listed DE Myles Garrett (hamstring) questionable; Matthew Stafford practiced fully Wednesday.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Mike Evans, Deebo Samuel Sr. and Myles Garrett play.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Two tenths of a point from the line, and three star players carry questionable tags. Pure wait-for-inactives territory, no opinion.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>58°F, wind 9 mph (gusts 15), rain/snow chance 0% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">BUF @ GB</div>
+    <div class="kick">Sun 5:20 PM PT</div></div>
+  <div class="nums">model <b>BUF by 1.7</b> line <b>BUF -2.5</b> <span class="pick">GB +2.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Green Bay ruled out WR Skyy Moore (ribs) and listed RB Josh Jacobs (finger), G Sean Rhyan (ankle) and G Aaron Banks (elbow) questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Buffalo ruled out LB Greg Rousseau (Knee); Josh Allen is active after rushing for 70 yards in Week 13 (ESPN).</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Josh Jacobs and both Green Bay guards play.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Under a point of edge is a coin flip, and Green Bay&#x27;s offensive line and backfield questions cut against taking the home dog.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>25°F, wind 4 mph (gusts 15), rain/snow chance 0% at kickoff (forecast). No weather effect.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">PIT @ JAX</div>
+    <div class="kick">Mon 5:15 PM PT</div></div>
+  <div class="nums">model <b>JAX by 5.8</b> line <b>JAX -6.5</b> <span class="pick">PIT +6.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Jacksonville lists RB Bhayshul Tuten (ankle), WRs Parker Washington (shoulder) and Jakobi Meyers (ankle), TE Quintin Morris (ankle), LB Dennis Gardeck (neck) and S Antonio Johnson (shoulder) all questionable.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Pittsburgh ruled out CB Donte Kent (knee) and listed RB Rico Dowdle (concussion), LB Jack Sawyer (knee), CB Brandin Echols (quad) and TE Robert Tonyan (illness) questionable; Mason Rudolph starts.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How many of Jacksonville&#x27;s top three skill players (Tuten, Washington, Meyers) suit up Monday night.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Seven tenths of a point from the line is a coin flip, with a 92% rain forecast and half of Jacksonville&#x27;s skill group questionable.</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>61°F, wind 5 mph (gusts 10), rain/snow chance 92% at kickoff (forecast). Lean under: rain 92%.</span></div>
+</section>
+</main>
+<footer>The model is 90-91-5 against the spread through Week 13, as shown on the standings page. These notes are a record, not an edge. Sunday-morning inactives can change every unknown below, and a note is only as fresh as the day it was written.</footer>
+</body>
+</html>
