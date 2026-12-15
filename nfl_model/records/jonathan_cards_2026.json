@@ -23,8 +23,7 @@
     ["ARI@DAL", "DAL -6.5", false], ["MIN@DET", "DET -2.5", false], ["IND@JAX", "JAX -7.5", false],
     ["LV@NYJ", "LV -1.5", false], ["CLE@PIT", "CLE +3.5", false], ["ATL@TB", "ATL +2.5", false],
     ["LAC@LA", "LA -6.5", true], ["KC@DEN", "DEN +1.5", false], ["NE@MIA", "NE -6.5", true],
-    ["PHI@WAS", "WAS -3.5", false], ["CHI@SEA", "SEA -3.5", false]
-  ]},
+    ["PHI@WAS", "WAS -3.5", false], ["CHI@SEA", "SEA -3.5", false]]},
   "9": {"lines": "his pick'em app's lines", "source": "Pick'em app sides, lines and doubles pasted by Jonathan 2026-11-19, read from each game's result mark (checked against ESPN finals); lines are the app's, not DraftKings. Week 9's sheet was posted late, after the games, on 2026-11-19.", "picks": [
     ["JAX@BAL", "JAX -9.5", false], ["CIN@ATL", "ATL +2.5", false], ["DEN@CAR", "DEN -2.5", false],
     ["DAL@IND", "DAL -5.5", false], ["NYJ@KC", "KC -9.5", false], ["DET@MIA", "DET -6.5", false],
@@ -45,5 +44,7 @@
     ["JAX@CHI", "CHI -3.5", false], ["WAS@TEN", "TEN +5.5", false], ["SF@NYG", "NYG +5.5", false],
     ["GB@NO", "GB -6.5", false], ["LAC@TB", "TB -6.5", true], ["MIA@DEN", "DEN -14.5", true],
     ["PHI@ARI", "PHI -4.5", false], ["BUF@NE", "BUF -9.5", false], ["CAR@MIN", "MIN -6.5", false],
-    ["HOU@PIT", "HOU -2.5", false], ["DAL@SEA", "DAL +6.5", false]]}
+    ["HOU@PIT", "HOU -2.5", false], ["DAL@SEA", "DAL +6.5", false]]},
+  "14": {"lines": "ESPN Pick'em's lines", "source": "ESPN Pick'em entry 'The Champ is Here', pulled from ESPN's public API 2026-12-15 7:24 AM PT: only the games his gridironmath.com card had no pick for at kickoff, at ESPN's lines; the rest of the week is his site card (every pick saved before kickoff and matched ESPN's own grading); doubles none", "picks": [
+    ["MIN@NE", "MIN -5.5", false]]}
 }
