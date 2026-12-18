@@ -1101,5 +1101,92 @@
     false
    ]
   ]
+ },
+ "15": {
+  "slates": [
+   "2026-w15"
+  ],
+  "picks": [
+   [
+    "SF@LAC",
+    "SF -10.5",
+    false
+   ],
+   [
+    "SEA@PHI",
+    "SEA -11.5",
+    false
+   ],
+   [
+    "CHI@BUF",
+    "BUF -3.0",
+    false
+   ],
+   [
+    "CIN@CAR",
+    "CAR +3.5",
+    false
+   ],
+   [
+    "MIA@GB",
+    "GB -13.5",
+    false
+   ],
+   [
+    "JAX@HOU",
+    "JAX +3.0",
+    true
+   ],
+   [
+    "CLE@NYG",
+    "CLE +3.0",
+    false
+   ],
+   [
+    "BAL@PIT",
+    "PIT -2.5",
+    false
+   ],
+   [
+    "NO@TB",
+    "NO +6.5",
+    false
+   ],
+   [
+    "IND@TEN",
+    "TEN +1.5",
+    false
+   ],
+   [
+    "ATL@WAS",
+    "ATL +5.5",
+    false
+   ],
+   [
+    "NYJ@ARI",
+    "ARI +5.5",
+    false
+   ],
+   [
+    "DAL@LA",
+    "LA -3.5",
+    false
+   ],
+   [
+    "DEN@LV",
+    "DEN -7.0",
+    false
+   ],
+   [
+    "DET@MIN",
+    "DET +4.5",
+    true
+   ],
+   [
+    "NE@KC",
+    "NE +10.5",
+    false
+   ]
+  ]
  }
 }
