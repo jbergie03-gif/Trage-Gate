@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 15 scouting notes — 2026</title>
+<style>
+  :root {
+    --bg:#0f1115; --card:#181b22; --line:#262b36; --text:#e8eaed;
+    --dim:#9aa0ac; --fact:#3fb950; --unknown:#d9a20b; --model:#a371f7;
+    --weather:#58a6ff;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 12px 60px; background:var(--bg);
+    color:var(--text);
+    font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header, main, footer { max-width:680px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 6px; }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:20px; }
+  .game { background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:14px 16px; margin-bottom:12px; }
+  .head { display:flex; justify-content:space-between; align-items:baseline;
+    gap:10px; margin-bottom:10px; }
+  .match { font-size:17px; font-weight:700; }
+  .kick { color:var(--dim); font-size:12px; white-space:nowrap; }
+  .nums { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13px;
+    color:var(--dim); margin-bottom:10px; }
+  .nums b { color:var(--text); font-weight:600; }
+  .pick { color:var(--model); font-weight:700; }
+  .note { display:flex; gap:8px; margin:7px 0; font-size:14.5px; }
+  .tag { flex:none; font-size:10px; font-weight:700; letter-spacing:.05em;
+    padding:3px 6px; border-radius:5px; height:fit-content; margin-top:2px; }
+  .tag.fact { background:#123a1c; color:var(--fact); }
+  .tag.unknown { background:#3a2d08; color:var(--unknown); }
+  .tag.read { background:#241a38; color:var(--model); }
+  .tag.weather { background:#0d2a45; color:var(--weather); }
+  footer { color:var(--dim); font-size:12.5px; border-top:1px solid var(--line);
+    margin-top:24px; padding-top:14px; }
+  a { color:#58a6ff; }
+  nav { max-width:680px; margin:0 auto 16px; font-size:13px; }
+  nav a { margin-right:14px; }
+</style>
+<style id="chrome">
+:root{--bg:#0f1115;--card:#181b22;--line:#262b36;--text:#e8eaed;--dim:#9aa0ac;
+--turf:#2fa84f;--turf-dark:#1b5e2d;--chalk:#f4f1ea;--model:#a371f7;--market:#58a6ff}
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--text);overflow-x:clip}
+nav.site{display:block;max-width:none;width:auto;font-size:16px;position:sticky;top:0;z-index:50;margin:-20px calc(50% - 50vw) 18px;padding:0 16px;
+background:linear-gradient(180deg,#131a16 0%,#0f1115 100%);
+border-bottom:2px solid var(--turf-dark);box-shadow:0 1px 0 #1b5e2d33,0 6px 18px #0008}
+.site .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:4px;
+height:52px;overflow-x:auto;scrollbar-width:none}
+.site .in::-webkit-scrollbar{display:none}
+.site .brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.02em;
+font-size:17px;color:var(--chalk);text-decoration:none;margin-right:10px;white-space:nowrap}
+.site .brand .ball{display:inline-block;width:22px;height:14px;border-radius:50%/60%;
+background:#8b4a1f;border:1.5px solid #c57b3f;position:relative;transform:rotate(-20deg)}
+.site .brand .ball:after{content:"";position:absolute;left:7px;right:7px;top:5px;height:2px;
+background:var(--chalk);box-shadow:0 0 0 .5px var(--chalk)}
+.site a.tab{color:var(--dim);text-decoration:none;font-size:14px;font-weight:600;
+padding:8px 12px;border-radius:9px;white-space:nowrap;position:relative}
+.site a.tab:hover{color:var(--text);background:#ffffff0d}
+.site a.tab.on{color:var(--chalk)}
+.site a.tab.on:after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;
+border-radius:2px;background:var(--turf)}
+.site .in::after{content:"";margin-left:auto;width:48px;height:14px;flex:none;
+background:repeating-linear-gradient(90deg,var(--turf-dark) 0 2px,transparent 2px 10px);opacity:.7}
+@media(max-width:520px){.site .brand span{display:none}}
+</style>
+</head>
+<body>
+<nav class="site"><div class="in"><a class="brand" href="/"><i class="ball"></i><span>Gridiron Math</span></a><a class="tab" href="/">Pick sheet</a><a class="tab" href="/week">Numbers</a><a class="tab on" href="/notes">Notes</a><a class="tab" href="/standings">Standings</a></div></nav>
+<header><h1>Week 15 scouting notes — 2026</h1><div class="sub">Written Saturday, December 19, 2026, morning PT. Lines are from the 09:05 PT DraftKings snapshot unless noted. FACT is checked, UNKNOWN is open, READ is opinion, and WEATHER is a kickoff forecast. The model was rerun with Jacksonville&#x27;s confirmed starter; the published pick sheet is unchanged.</div></header>
+<main>
+<section class="game">
+  <div class="head"><div class="match">SF @ LAC</div>
+    <div class="kick">Thu 5:15 PM PT</div></div>
+  <div class="nums">model <b>No Saturday number — game already final</b> line <b>SF -9.5 (nflverse close; not in the Saturday snapshot)</b> <span class="pick">No new pick — locked</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Final: San Francisco 31, Los Angeles Chargers 21 (ESPN box score).</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">SEA @ PHI</div>
+    <div class="kick">Sat 2:00 PM PT</div></div>
+  <div class="nums">model <b>SEA by 13.4</b> line <b>SEA -11.5</b> <span class="pick">SEA -11.5 — model edge 1.9, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>37°F, wind 4 mph (gusts 17), rain/snow chance 0% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Joe Milton III started for Philadelphia against Indianapolis in Week 14 and is first on ESPN&#x27;s current Eagles depth chart, ahead of Tanner McKee. ESPN lists Dallas Goedert out for Philadelphia.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Philadelphia can sustain drives with the Week 14 starter and a different tight end rotation.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Seattle is the model&#x27;s side, but that is a big spread to ask an away team to cover.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">CHI @ BUF</div>
+    <div class="kick">Sat 5:20 PM PT</div></div>
+  <div class="nums">model <b>BUF by 6.2</b> line <b>BUF -3.0</b> <span class="pick">BUF -3.0 — model edge 3.2</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>31°F, wind 8 mph (gusts 24), rain/snow chance 10% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Chicago tackle Ozzy Trapilo and tight end Colston Loveland out, and Buffalo linebacker Greg Rousseau questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Rousseau plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Buffalo laying exactly three is a better number than laying three and a half. No need to chase if that number disappears.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">CIN @ CAR</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>CIN by 0.8</b> line <b>CIN -3.5</b> <span class="pick">CAR +3.5 — model edge 2.7</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>50°F, wind 10 mph (gusts 19), rain/snow chance 1% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Carolina tackle Ikem Ekwonu and linebacker Devin Lloyd out, and guard Damien Lewis questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Lewis plays alongside the replacement at tackle.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The half point above three matters. The depleted Carolina line is the reason not to treat that as a free cushion.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">MIA @ GB</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>GB by 14.0</b> line <b>GB -14.0</b> <span class="pick">MIA +14.0 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>37°F, wind 6 mph (gusts 17), rain/snow chance 12% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Kyle McCord took Miami&#x27;s first pass in Week 14; ESPN lists Malik Willis on injured reserve on the Dolphins depth chart.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How much of Miami&#x27;s Week 14 offense carries over on the road.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The rounded model and market both say 14. No opinion.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">JAX @ HOU</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>HOU by 0.0 (rounded)</b> line <b>HOU -3.5</b> <span class="pick">JAX +3.5 — model edge 3.5</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>63°F, wind 7 mph (gusts 14), rain/snow chance 39% at kickoff (forecast). No weather effect (only if the roof is open).</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Jacksonville quarterback Trevor Lawrence out and reports Quinn Ewers will start; the model swaps Lawrence for Ewers. ESPN also lists Houston guard Ed Ingram out.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How Ewers handles a full game against Houston; the model&#x27;s quarterback estimate is not a scouting grade.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The correction shrinks the original Jacksonville edge. Getting more than a field goal helps; it does not erase the backup-quarterback uncertainty.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">CLE @ NYG</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>NYG by 1.3</b> line <b>NYG -3.0</b> <span class="pick">CLE +3.0 — model edge 1.7, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>41°F, wind 9 mph (gusts 18), rain/snow chance 2% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Cleveland&#x27;s Quinshon Judkins and Giants tackle Francis Mauigoa out.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How Cleveland replaces Judkins&#x27; work this week.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Three is a useful cushion, but the gap stays inside the model&#x27;s error bar with Cleveland replacing its starting back.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">BAL @ PIT</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>PIT by 4.4</b> line <b>PIT -2.5</b> <span class="pick">PIT -2.5 — model edge 1.9, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>40°F, wind 8 mph (gusts 22), rain/snow chance 4% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Baltimore corner Nate Wiggins out and Pittsburgh kicker Chris Boswell questionable. Mason Rudolph took Pittsburgh&#x27;s first pass in Week 14.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Boswell plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>A short home favorite is the model&#x27;s side; the quarterback and kicking situations keep it from becoming a strong opinion.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">NO @ TB</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>TB by 4.9</b> line <b>TB -6.5</b> <span class="pick">NO +6.5 — model edge 1.6, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>62°F, wind 6 mph (gusts 9), rain/snow chance 0% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Tampa Bay running back Bucky Irving and New Orleans quarterback Tyler Shough out. Spencer Rattler started for New Orleans in Week 14.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Tampa Bay redistributes enough offense through the air to make up for Irving&#x27;s absence.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The model takes the points, but getting six and a half is not the same as getting seven.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">IND @ TEN</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>TEN by 1.8</b> line <b>IND -1.5</b> <span class="pick">TEN +1.5 — model edge 3.3</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>54°F, wind 11 mph (gusts 21), rain/snow chance 1% at kickoff (forecast). Small under lean: wind 11 mph.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Anthony Richardson Sr. started for Indianapolis in its 27–0 Week 14 win at Philadelphia. ESPN lists Tennessee tackle JC Latham questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Tennessee has Latham and its expected line configuration.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>This is a small disagreement about the winner, not a claim that Indianapolis&#x27; shutout was a fluke.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">ATL @ WAS</div>
+    <div class="kick">Sun 10:00 AM PT</div></div>
+  <div class="nums">model <b>WAS by 4.3</b> line <b>WAS -5.5</b> <span class="pick">ATL +5.5 — model edge 1.2, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>48°F, wind 7 mph (gusts 17), rain/snow chance 4% at kickoff (forecast). No weather effect.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Andy Dalton and Jayden Daniels took their teams&#x27; first passes in Week 14. ESPN lists Washington guard Sam Cosmi questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Cosmi plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Atlanta is the model side, but the gap is too small to take a strong stand.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">NYJ @ ARI</div>
+    <div class="kick">Sun 1:05 PM PT</div></div>
+  <div class="nums">model <b>NYJ by 1.5</b> line <b>NYJ -5.5</b> <span class="pick">ARI +5.5 — DOUBLE, model edge 4.0</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>74°F, wind 3 mph (gusts 7), rain/snow chance 0% at kickoff (forecast). No weather effect (only if the roof is open).</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Kedon Slovis started Arizona&#x27;s last game in Week 13 and is first on ESPN&#x27;s depth chart. ESPN lists Arizona quarterback Carson Beck questionable.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>How Arizona&#x27;s starting quarterback plays after the bye.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The model still makes the Jets the likelier winner. This is a spread opinion, not an Arizona outright pick.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">DAL @ LA</div>
+    <div class="kick">Sun 1:25 PM PT</div></div>
+  <div class="nums">model <b>LA by 3.4</b> line <b>LA -3.5</b> <span class="pick">DAL +3.5 — coin flip, no opinion</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Rams defensive end Myles Garrett and Dallas tight end Jake Ferguson questionable. Dak Prescott took Dallas&#x27; first pass in its Week 13 game before a Week 14 bye.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Garrett and Ferguson play.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Either active list matters more than the tenth of a point separating the model and the market.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">DEN @ LV</div>
+    <div class="kick">Sun 1:25 PM PT</div></div>
+  <div class="nums">model <b>DEN by 8.3</b> line <b>DEN -7.0</b> <span class="pick">DEN -7.0 — model edge 1.3, inside its error bar</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Denver linebacker Jonathon Cooper out and Raiders center Trey Zuhn III questionable. Fernando Mendoza started for Las Vegas in Week 14.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Zuhn is available.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>Buying off seven is not enough reason to play a side this close to the model&#x27;s number.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">DET @ MIN</div>
+    <div class="kick">Sun 5:20 PM PT</div></div>
+  <div class="nums">model <b>MIN by 0.7</b> line <b>MIN -4.5</b> <span class="pick">DET +4.5 — DOUBLE, model edge 3.8</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>Indoors.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>Kirk Cousins opened for Minnesota in Week 14 and is first on ESPN&#x27;s current Vikings depth chart. ESPN lists Vikings tight end T.J. Hockenson questionable and Lions tackle Blake Miller out.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>Whether Hockenson is available.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The model sees a near-even game. Detroit&#x27;s tackle absence is a reason to be cautious even with the extra points.</span></div>
+</section>
+<section class="game">
+  <div class="head"><div class="match">NE @ KC</div>
+    <div class="kick">Mon 5:15 PM PT</div></div>
+  <div class="nums">model <b>KC by 7.0</b> line <b>KC -10.5</b> <span class="pick">NE +10.5 — model edge 3.5</span></div>
+  <div class="note"><span class="tag weather">WEATHER</span><span>57°F, wind 22 mph (gusts 45), rain/snow chance 0% at kickoff (forecast). Lean under: wind 22 mph.</span></div>
+  <div class="note"><span class="tag fact">FACT</span><span>ESPN lists Patriots quarterback Drake Maye out and Week 14 starter Tommy DeVito questionable. Behren Morton is the next untagged quarterback on ESPN&#x27;s Patriots depth chart.</span></div>
+  <div class="note"><span class="tag unknown">UNKNOWN</span><span>New England&#x27;s starter. This model line assumes DeVito; it is not a confirmation he plays.</span></div>
+  <div class="note"><span class="tag read">READ</span><span>The backup scenario takes most of the edge away. I would wait on the quarterback before treating the number as actionable.</span></div>
+</section>
+</main>
+<footer>The model is 99-97-5 against the spread through Week 14, as shown on Gridiron Math standings. These notes are a record, not an edge. Injury designations may change before kickoff.</footer>
+</body>
+</html>
