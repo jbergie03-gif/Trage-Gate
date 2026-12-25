@@ -46,5 +46,7 @@
     ["PHI@ARI", "PHI -4.5", false], ["BUF@NE", "BUF -9.5", false], ["CAR@MIN", "MIN -6.5", false],
     ["HOU@PIT", "HOU -2.5", false], ["DAL@SEA", "DAL +6.5", false]]},
   "14": {"lines": "ESPN Pick'em's lines", "source": "ESPN Pick'em entry 'The Champ is Here', pulled from ESPN's public API 2026-12-15 7:24 AM PT: only the games his gridironmath.com card had no pick for at kickoff, at ESPN's lines; the rest of the week is his site card (every pick saved before kickoff and matched ESPN's own grading); doubles none", "picks": [
-    ["MIN@NE", "MIN -5.5", false]]}
+    ["MIN@NE", "MIN -5.5", false]]},
+  "15": {"lines": "ESPN Pick'em's lines", "source": "ESPN Pick'em entry 'The Champ is Here', pulled from ESPN's public API 2026-12-22 7:23 AM PT: only the games his gridironmath.com card had no pick for at kickoff, at ESPN's lines; the rest of the week is his site card (every pick saved before kickoff and matched ESPN's own grading); doubles none", "picks": [
+    ["SF@LAC", "SF -11.5", false], ["SEA@PHI", "SEA -11.5", false], ["CHI@BUF", "CHI +2.5", false]]}
 }
